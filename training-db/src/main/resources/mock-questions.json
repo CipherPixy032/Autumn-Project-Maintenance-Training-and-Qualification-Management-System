@@ -1,4 +1,0 @@
-[
-  {"type":"single_choice","question":"Which term completes the chapter excerpt? {excerpt}","options":["A. {term}","B. {other}"],"answer":"A","explanation":"{source}"},
-  {"type":"short_answer","question":"Supply the missing term from this chapter excerpt: {excerpt}","options":[],"answer":"{term}","explanation":"{source}"}
-]
